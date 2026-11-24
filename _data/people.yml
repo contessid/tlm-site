@@ -1,13 +1,25 @@
 # People involved in TLM - Trento Local Minimum
 next_speakers:
   # Upcoming speakers — move to "speakers" after their session
+  - name: "Paolo Rota"
+    affiliation: "University of Trento (DISI)"
+    talk: "Foundation Models for Visual Understanding"
+    image: /assets/img/paolo_rota.webp
+    date: "2026-11-26"
+    linkedin: https://www.linkedin.com/in/paolo-rota-216362a/
+  - name: "Guido Tiana"
+    affiliation: "University of Milan"
+    talk: "TBA"
+    image: /assets/img/guido_tiana.jpeg
+    date: "2027-01-21"
+
+speakers:
   - name: "Silvia Vicentini"
     affiliation: "Mindicity"
     talk: "Diffusion Models LAB"
     image: /assets/img/silvia.png
     date: "2026-06-25"
-
-speakers:
+    linkedin: https://www.linkedin.com/in/silvia-vicentini-707743210/
   - name: "Davide Talon"
     affiliation: "FBK"
     talk: "Multimodal Learning: advancing vision with language"

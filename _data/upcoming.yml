@@ -6,13 +6,31 @@
 # type: lab   → hands-on coding session
 
 sessions:
-  - date: 2026-06-25
+  - date: 2026-11-26
+    time: "19-21"
+    type: talk
+    title: "Foundation Models for Visual Understanding"
+    speaker: "Paolo Rota (DISI, Unitn)"
+    paper: ""
+    paper_url: ""
+    # notes: ""
+
+  - date: 2026-11-26
     time: "19-21"
     type: lab
-    title: "Diffusion Models"
-    speaker: "Silvia Vicentini"
-    repo_url: "https://github.com/tlm-journalclub-org/diffusion-models-tlm"
-    notes: "Extended lab session (theory + coding)"
+    title: "From images to video with foundation models"
+    speaker: "Daniele Contessi"
+    repo_url: ""
+    # notes: ""
+
+  - date: 2027-01-21
+    time: "19-21"
+    type: talk
+    title: "TBA"
+    speaker: "Guido Tiana (Unimi)"
+    paper: ""
+    paper_url: ""
+    # notes: ""
 
   # --- Add future sessions below ---
   # - date: 2025-05-08

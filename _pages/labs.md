@@ -37,7 +37,7 @@ All lab repositories are hosted on the [TLM GitHub organization](https://github.
 
 | Date     | Topic            | Repository |
 | -------- | ---------------- | ---------- |
-| Jun 2026 | Diffusion Models | [Diffusion Models](https://github.com/tlm-journalclub-org/diffusion-models-tlm) |
+| Nov 2026 | From images to video with foundation models | Coming soon |
 
 ## Past Labs
 
@@ -46,6 +46,7 @@ All lab repositories are hosted on the [TLM GitHub organization](https://github.
 | Mar 2026 | LLM Lego: playing in the embeddings space | [LLMlego](https://github.com/tlm-journalclub-org/LLMlego)                        |
 | Apr 2026 | Basics of Optimization                    | [Optimization](https://github.com/tlm-journalclub-org/Optimization)              |
 | May 2026 | Multimodal Learning                       | [Multimodal Learning](https://github.com/tlm-journalclub-org/MultimodalLearning) |
+| Jun 2026 | Diffusion Models                          | [Diffusion Models](https://github.com/tlm-journalclub-org/diffusion-models-tlm)   |
 
 
 
