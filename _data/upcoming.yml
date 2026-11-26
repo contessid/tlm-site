@@ -20,7 +20,7 @@ sessions:
     type: lab
     title: "From images to video with foundation models"
     speaker: "Daniele Contessi"
-    repo_url: ""
+    repo_url: "https://github.com/tlm-journalclub-org/VideoUnderstanding"
     # notes: ""
 
   - date: 2027-01-21

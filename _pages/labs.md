@@ -37,7 +37,7 @@ All lab repositories are hosted on the [TLM GitHub organization](https://github.
 
 | Date     | Topic            | Repository |
 | -------- | ---------------- | ---------- |
-| Nov 2026 | From images to video with foundation models | Coming soon |
+| Nov 2026 | From images to video with foundation models | [Video Understanding](https://github.com/tlm-journalclub-org/VideoUnderstanding) |
 
 ## Past Labs
 
