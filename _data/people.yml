@@ -1,12 +1,12 @@
 # People involved in TLM - Trento Local Minimum
 next_speakers:
   # Upcoming speakers — move to "speakers" after their session
-  - name: "Paolo Rota"
-    affiliation: "University of Trento (DISI)"
-    talk: "Foundation Models for Visual Understanding"
-    image: /assets/img/paolo_rota.webp
-    date: "2026-11-26"
-    linkedin: https://www.linkedin.com/in/paolo-rota-216362a/
+  - name: "Lorenzo Castelli"
+    affiliation: "Ph.D. student, University of Trento and NEST"
+    talk: "Deep Operator Network: from basis to radiation chemistry"
+    image: /assets/img/lorenzo_castelli.jpeg
+    date: "2026-12-16"
+    linkedin: https://www.linkedin.com/in/lorenzo-castelli-8ba3ab1bb/
   - name: "Guido Tiana"
     affiliation: "University of Milan"
     talk: "TBA"
@@ -14,6 +14,12 @@ next_speakers:
     date: "2027-01-21"
 
 speakers:
+  - name: "Paolo Rota"
+    affiliation: "University of Trento (DISI)"
+    talk: "Foundation Models for Visual Understanding"
+    image: /assets/img/paolo_rota.webp
+    date: "2026-11-26"
+    linkedin: https://www.linkedin.com/in/paolo-rota-216362a/
   - name: "Silvia Vicentini"
     affiliation: "Mindicity"
     talk: "Diffusion Models LAB"

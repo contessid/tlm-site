@@ -6,21 +6,13 @@
 # type: lab   → hands-on coding session
 
 sessions:
-  - date: 2026-11-26
+  - date: 2026-12-16
     time: "19-21"
     type: talk
-    title: "Foundation Models for Visual Understanding"
-    speaker: "Paolo Rota (DISI, Unitn)"
+    title: "Deep Operator Network: from basis to radiation chemistry"
+    speaker: "Lorenzo Castelli (Unitn & NEST)"
     paper: ""
     paper_url: ""
-    # notes: ""
-
-  - date: 2026-11-26
-    time: "19-21"
-    type: lab
-    title: "From images to video with foundation models"
-    speaker: "Daniele Contessi"
-    repo_url: "https://github.com/tlm-journalclub-org/VideoUnderstanding"
     # notes: ""
 
   - date: 2027-01-21
